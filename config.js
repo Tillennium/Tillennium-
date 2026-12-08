@@ -11,8 +11,8 @@ window.TILLENIUM_CONFIG = {
      only simulated in the browser and NO email is sent. */
   inboxEmail: 'admin@tillenium.network',
   provider: 'formspree',
-  formspreeId: 'mwloykkkkknrkkkkd',                     /* from formspree.io/f/<id> */
-  formspreeUrl: 'https://formspree.io/f/mwlnhikkkkkffoynrd',  /* <-- PUT YOUR FORMSPREE URL HERE (used by the request-access form) */
+  formspreeId: 'mwloynrd',                     /* from formspree.io/f/<id> */
+  formspreeUrl: 'https://formspree.io/f/mwloynrd',  /* <-- PUT YOUR FORMSPREE URL HERE (used by the request-access form) */
   emailjs: { serviceId: 'YOUR_SERVICE_ID', templateId: 'YOUR_TEMPLATE_ID', publicKey: 'YOUR_PUBLIC_KEY' },
   accessEndpoint: null,                            /* optional custom endpoint; overrides provider */
   blockFreeEmailDomains: false,
